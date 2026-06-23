@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - BillScan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+    
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="auth-container bg-white p-5 rounded-4 shadow-sm border w-100">
+            <div class="text-center mb-4">
+                <a href="../index.html" class="text-decoration-none d-inline-flex align-items-center gap-2 text-primary-custom fw-bold fs-3 mb-3">
+                    <i class="bi bi-wallet2 text-accent"></i> BillScan
+                </a>
+                <h3 class="fw-bold">Bienvenido de nuevo</h3>
+                <p class="text-muted small">Inicia sesión para controlar tus gastos</p>
+            </div>
+
+            <!-- Login form -->
+            <form id="loginForm">
+                <div class="d-grid gap-3 mb-4">
+                    <a href="#" class="btn btn-google py-2 rounded-3">
+                        <i class="bi bi-google text-danger"></i> Continuar con Google (Gmail)
+                    </a>
+                    <a href="#" class="btn btn-microsoft py-2 rounded-3">
+                        <i class="bi bi-microsoft text-info"></i> Continuar con Microsoft (Outlook)
+                    </a>
+                </div>
+
+                <div class="position-relative text-center mb-4">
+                    <hr class="text-muted">
+                    <span class="position-absolute top-50 start-50 translate-middle bg-white px-2 small text-muted">O inicia con tu correo</span>
+                </div>
+
+                <div id="authError" class="alert alert-danger d-none small"></div>
+
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">Correo Electrónico</label>
+                    <input type="email" id="loginEmail" class="form-control" placeholder="tu@correo.com" required>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label small fw-bold">Contraseña</label>
+                    <input type="password" id="loginPassword" class="form-control" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary bg-primary-custom border-0 w-100 py-2 fw-bold rounded-3">Iniciar Sesión</button>
+            </form>
+
+            <div class="text-center mt-4 small">
+                <p class="text-muted mb-0">¿No tienes cuenta? <a href="register.html" class="text-accent fw-bold text-decoration-none">Regístrate gratis</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>

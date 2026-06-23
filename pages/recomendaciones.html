@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendaciones - BillScan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div class="wrapper">
+        <aside class="sidebar d-none d-md-flex">
+            <div class="sidebar-header d-flex align-items-center gap-2">
+                <i class="bi bi-wallet2 text-accent"></i> BillScan
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="bi bi-grid-1x2-fill"></i> Dashboard</a>
+                <a href="servicios.html"><i class="bi bi-box-seam"></i> Servicios Activos</a>
+                <a href="alertas.html" class="d-flex justify-content-between align-items-center">
+                    <span><i class="bi bi-bell-fill"></i> Alertas</span>
+                    <span class="badge bg-alert rounded-pill">2</span>
+                </a>
+                <a href="recomendaciones.html" class="active"><i class="bi bi-stars"></i> Recomendaciones</a>
+                <a href="configuracion.html"><i class="bi bi-gear-fill"></i> Configuración</a>
+            </nav>
+            <div class="p-3 border-top" style="border-color: var(--secondary-color) !important;">
+                <a href="#" onclick="logout(); return false;" class="text-decoration-none text-white-50 d-flex align-items-center gap-2 hover-white">
+                    <i class="bi bi-box-arrow-left"></i> Cerrar sesión
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-light d-md-none border-0"><i class="bi bi-list fs-4"></i></button>
+                    <h5 class="mb-0 fw-bold d-none d-sm-block text-primary-custom">Recomendaciones de Ahorro</h5>
+                </div>
+                <div class="d-flex align-items-center gap-4">
+                    <img src="https://placehold.co/100x100/10b981/ffffff?text=CP" alt="Avatar" class="avatar-img shadow-sm">
+                </div>
+            </header>
+
+            <div class="container-fluid p-4">
+                <div class="row g-4">
+                    <!-- Recommendation 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <div class="bg-success-light text-success rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width:60px;height:60px;">
+                                    <i class="bi bi-stars fs-3"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2">Cancelar Suscripción Inactiva</h5>
+                                <p class="text-muted small mb-4">Nuestra IA detecta que no has interactuado con correos de <strong>Adobe CC</strong> en los últimos 3 meses, pero sigues pagando $45.000/mes.</p>
+                                <div class="p-3 bg-light rounded-3 mb-4">
+                                    <span class="d-block small text-muted mb-1">Ahorro potencial anual:</span>
+                                    <span class="fw-bold text-accent fs-4">$540.000 COP</span>
+                                </div>
+                                <button class="btn btn-accent w-100 fw-bold">Cancelar Servicio</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Recommendation 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <div class="bg-primary-light text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width:60px;height:60px;">
+                                    <i class="bi bi-arrow-repeat fs-3"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2">Cambiar a Plan Anual</h5>
+                                <p class="text-muted small mb-4">Actualmente pagas $35.000/mes por <strong>Netflix</strong>. Si cambias a un plan anual puedes obtener un 15% de descuento con tu proveedor.</p>
+                                <div class="p-3 bg-light rounded-3 mb-4">
+                                    <span class="d-block small text-muted mb-1">Ahorro potencial anual:</span>
+                                    <span class="fw-bold text-primary fs-4">$63.000 COP</span>
+                                </div>
+                                <button class="btn btn-outline-primary w-100 fw-bold">Ver Opciones</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/api.js"></script>`n    <script src="../js/dashboard.js"></script>
+</body>
+</html>

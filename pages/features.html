@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo Funciona - BillScan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom py-3 static-nav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="../index.html">
+                <i class="bi bi-wallet2 text-accent fs-3"></i> BillScan
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="features.html">Cómo Funciona</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Precios</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-outline-light">Iniciar Sesión</a>
+                    <a href="register.html" class="btn btn-accent px-4 fw-bold">Comenzar Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold text-primary-custom display-5 mb-3">La IA trabajando para ti</h1>
+                <p class="lead text-muted mx-auto" style="max-width: 700px;">Descubre cómo transformamos el desorden de tu bandeja de entrada en ahorros reales con solo unos clics.</p>
+            </div>
+
+            <!-- Zigzag 1 -->
+            <div class="row align-items-center mb-5 py-4">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://placehold.co/600x400/1e293b/10b981?text=Conexi%C3%B3n+OAuth" alt="Conexión Segura" class="img-fluid rounded-4 shadow-sm border">
+                </div>
+                <div class="col-md-5 offset-md-1">
+                    <div class="icon-wrapper mb-3 text-primary-custom fs-1"><i class="bi bi-shield-lock"></i></div>
+                    <h3 class="fw-bold mb-3 text-primary-custom">Conexión OAuth Segura</h3>
+                    <p class="text-muted fs-5">Vincula tu cuenta de correo (Gmail o Outlook) en segundos sin compartir contraseñas. Utilizamos el protocolo estándar de la industria OAuth 2.0. Solo accedemos a correos que contengan recibos o facturas (modo de solo lectura).</p>
+                </div>
+            </div>
+
+            <!-- Zigzag 2 -->
+            <div class="row align-items-center mb-5 py-4 flex-md-row-reverse">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://placehold.co/600x400/1e293b/10b981?text=Extracci%C3%B3n+IA" alt="Lectura IA" class="img-fluid rounded-4 shadow-sm border">
+                </div>
+                <div class="col-md-5 me-auto">
+                    <div class="icon-wrapper mb-3 text-accent fs-1"><i class="bi bi-robot"></i></div>
+                    <h3 class="fw-bold mb-3 text-primary-custom">Lectura Automática</h3>
+                    <p class="text-muted fs-5">Nuestra IA procesa los PDFs y cuerpos de correos identificando fechas, montos, impuestos y nombres de proveedores. Categoriza automáticamente servicios como energía, internet, streaming y software.</p>
+                </div>
+            </div>
+
+            <!-- Zigzag 3 -->
+            <div class="row align-items-center py-4">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://placehold.co/600x400/1e293b/10b981?text=Dashboard+de+Alertas" alt="Alertas" class="img-fluid rounded-4 shadow-sm border">
+                </div>
+                <div class="col-md-5 offset-md-1">
+                    <div class="icon-wrapper mb-3 text-warning fs-1"><i class="bi bi-bell-fill"></i></div>
+                    <h3 class="fw-bold mb-3 text-primary-custom">Detección de Anomalías</h3>
+                    <p class="text-muted fs-5">Construimos un historial de tus pagos. Si la factura sube injustificadamente o si se te cobra dos veces la misma suscripción, te alertamos de inmediato para que tomes acción.</p>
+                    <a href="register.html" class="btn btn-accent mt-3 px-4 py-2 fw-bold">Empezar a ahorrar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 border-top bg-primary-custom">
+        <div class="container text-center">
+            <p class="small mb-0 text-white-50">&copy; 2026 BillScan. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alertas - BillScan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div class="wrapper">
+        <aside class="sidebar d-none d-md-flex">
+            <div class="sidebar-header d-flex align-items-center gap-2">
+                <i class="bi bi-wallet2 text-accent"></i> BillScan
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="bi bi-grid-1x2-fill"></i> Dashboard</a>
+                <a href="servicios.html"><i class="bi bi-box-seam"></i> Servicios Activos</a>
+                <a href="alertas.html" class="active d-flex justify-content-between align-items-center">
+                    <span><i class="bi bi-bell-fill"></i> Alertas</span>
+                    <span class="badge bg-alert rounded-pill">2</span>
+                </a>
+                <a href="recomendaciones.html"><i class="bi bi-stars"></i> Recomendaciones</a>
+                <a href="configuracion.html"><i class="bi bi-gear-fill"></i> Configuración</a>
+            </nav>
+            <div class="p-3 border-top" style="border-color: var(--secondary-color) !important;">
+                <a href="#" onclick="logout(); return false;" class="text-decoration-none text-white-50 d-flex align-items-center gap-2 hover-white">
+                    <i class="bi bi-box-arrow-left"></i> Cerrar sesión
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-light d-md-none border-0"><i class="bi bi-list fs-4"></i></button>
+                    <h5 class="mb-0 fw-bold d-none d-sm-block text-primary-custom">Centro de Alertas</h5>
+                </div>
+                <div class="d-flex align-items-center gap-4">
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="https://placehold.co/100x100/10b981/ffffff?text=CP" alt="Avatar" class="avatar-img shadow-sm">
+                    </div>
+                </div>
+            </header>
+
+            <div class="container-fluid p-4">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h5 class="fw-bold text-primary-custom mb-0">Alertas Pendientes (2)</h5>
+                            <button class="btn btn-sm btn-outline-secondary">Marcar todas como leídas</button>
+                        </div>
+                        
+                        <!-- Alert 1 (Danger) -->
+                        <div class="card border-0 shadow-sm mb-3" style="border-left: 4px solid var(--danger-color) !important;">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div class="d-flex gap-3 align-items-center">
+                                        <div class="icon-box bg-danger-subtle text-danger rounded p-2" style="width:40px;height:40px;"><i class="bi bi-files fs-5"></i></div>
+                                        <h5 class="fw-bold mb-0">Posible Duplicidad de Pago</h5>
+                                    </div>
+                                    <span class="text-muted small">Hace 2 horas</span>
+                                </div>
+                                <p class="text-muted ms-5 ps-2 mb-3">Hemos detectado dos cobros de <strong>$35.000 COP</strong> por parte de <strong>Netflix</strong> en un periodo de 5 días (10 Jun y 15 Jun).</p>
+                                <div class="ms-5 ps-2 d-flex gap-2">
+                                    <button class="btn btn-danger btn-sm">Ver Facturas</button>
+                                    <button class="btn btn-light btn-sm text-muted">Ignorar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Alert 2 (Warning) -->
+                        <div class="card border-0 shadow-sm mb-3" style="border-left: 4px solid var(--alert-color) !important;">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div class="d-flex gap-3 align-items-center">
+                                        <div class="icon-box bg-warning-subtle text-warning rounded p-2" style="width:40px;height:40px;"><i class="bi bi-graph-up-arrow fs-5"></i></div>
+                                        <h5 class="fw-bold mb-0">Aumento Inusual en Recibo</h5>
+                                    </div>
+                                    <span class="text-muted small">Ayer</span>
+                                </div>
+                                <p class="text-muted ms-5 ps-2 mb-3">El recibo de <strong>Enel</strong> de este mes es de <strong>$125.000 COP</strong>, un 15% más alto que tu promedio histórico ($108.000 COP).</p>
+                                <div class="ms-5 ps-2 d-flex gap-2">
+                                    <button class="btn btn-warning btn-sm text-dark">Analizar Tendencia</button>
+                                    <button class="btn btn-light btn-sm text-muted">Ignorar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-white rounded-3 p-4 border">
+                            <h6 class="fw-bold mb-3">Historial Resuelto</h6>
+                            <p class="text-muted small mb-0">No hay alertas resueltas recientemente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/api.js"></script>`n    <script src="../js/dashboard.js"></script>
+</body>
+</html>
